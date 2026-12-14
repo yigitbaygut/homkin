@@ -1,8 +1,8 @@
 # Homkin
 
-Small apps for your Mac, gathered in one home. **v1 beta.** Closed source: this repository only hosts the downloads and the terms; the source code is not public.
+Small apps for your Mac, gathered in one home. **Beta.** Closed source: this repository only hosts the downloads and the terms; the source code is not public.
 
-**Download:** [Homkin-v1-deneme.dmg](https://github.com/yigitbaygut/homkin/releases/latest/download/Homkin-v1-deneme.dmg) — Apple silicon (M1 or later), macOS 14 or later. Also on [homkin.com](https://homkin.com/indir/).
+**Download:** [Homkin-deneme.dmg](https://github.com/yigitbaygut/homkin/releases/latest/download/Homkin-deneme.dmg) — Apple silicon (M1 or later), macOS 14 or later. Also on [homkin.com](https://homkin.com/indir/).
 
 ## Install
 
@@ -18,9 +18,9 @@ This beta works offline and doesn't update itself. Apps marked "Soon" come in a 
 
 ## Türkçe
 
-Mac'in için küçük uygulamalar, tek bir evde. **v1 beta.** Kapalı kaynak: bu depoda sadece indirme dosyaları ve koşullar var, kaynak kod açık değil.
+Mac'in için küçük uygulamalar, tek bir evde. **Beta.** Kapalı kaynak: bu depoda sadece indirme dosyaları ve koşullar var, kaynak kod açık değil.
 
-**İndir:** [Homkin-v1-deneme.dmg](https://github.com/yigitbaygut/homkin/releases/latest/download/Homkin-v1-deneme.dmg) — Apple Silicon (M1 ve sonrası), macOS 14 ve sonrası. [homkin.com](https://homkin.com/indir/)'da da var.
+**İndir:** [Homkin-deneme.dmg](https://github.com/yigitbaygut/homkin/releases/latest/download/Homkin-deneme.dmg) — Apple Silicon (M1 ve sonrası), macOS 14 ve sonrası. [homkin.com](https://homkin.com/indir/)'da da var.
 
 ### Kurulum
 
