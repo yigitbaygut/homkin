@@ -8,11 +8,11 @@ Small apps for your Mac, gathered in one home. **Beta.** Closed source: this rep
 
 1. Open the disk image and drag **Homkin** to **Applications**.
 2. Open Homkin. macOS says it can't check the app (this beta isn't notarized yet): open **System Settings › Privacy & Security**, scroll down and click **Open Anyway**. Only once, only for Homkin.
-3. In Homkin, click **Download** on the roomies you want. They are all inside the package; no internet connection is needed.
+3. In Homkin, click **Download** on the roomies you want. They are downloaded from GitHub, so you need an internet connection.
 
-This beta works offline and doesn't update itself. Apps marked "Soon" come in a later version.
+Homkin and the roomies you installed update themselves from GitHub (Homkin checks once a day). Apps marked "Soon" come in a later version.
 
-[Terms of Use](TERMS.md) · [Privacy](PRIVACY.md)
+By downloading and installing Homkin you accept the [Terms of Use](TERMS.md). How your data is handled: [Privacy](PRIVACY.md). Rights holders can ask for a song's lyrics to be removed: see "Lyrics and copyright" in the [Terms of Use](TERMS.md).
 
 ---
 
@@ -26,8 +26,8 @@ Mac'in için küçük uygulamalar, tek bir evde. **Beta.** Kapalı kaynak: bu de
 
 1. Disk görüntüsünü aç, **Homkin**'i **Uygulamalar**'a sürükle.
 2. Homkin'i aç. macOS uygulamayı denetleyemediğini söyler (bu beta henüz Apple onayından geçmedi): **Sistem Ayarları › Gizlilik ve Güvenlik**'te aşağı in, **Yine de Aç**'a bas. Bu sadece bir kez, sadece Homkin için.
-3. Homkin'de istediğin roomie'lerde **İndir**'e bas. Hepsi paketin içinde, internet gerekmiyor.
+3. Homkin'de istediğin roomie'lerde **İndir**'e bas. Roomie'ler GitHub'dan iner, internet gerekir.
 
-Bu beta internetsiz çalışır ve kendini güncellemez. "Yakında" yazanlar sonraki sürümde gelecek.
+Homkin ve kurduğun roomie'ler GitHub'dan kendini günceller (Homkin günde bir bakar). "Yakında" yazanlar sonraki sürümde gelecek.
 
-[Kullanım koşulları](TERMS.md) · [Gizlilik](PRIVACY.md)
+Homkin'i indirip kurarak [Kullanım koşulları](TERMS.md)'nı kabul etmiş olursun. Verilerin nasıl işlendiği: [Gizlilik](PRIVACY.md). Hak sahipleri bir şarkının sözlerinin kaldırılmasını isteyebilir: [Kullanım koşulları](TERMS.md)'ndaki "Telif ve şarkı sözleri" bölümü.
